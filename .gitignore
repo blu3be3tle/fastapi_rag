@@ -1,0 +1,53 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# ======================
+# Virtual Environments
+# ======================
+venv/
+.env/
+.env.*
+
+# ======================
+# FastAPI / Uvicorn
+# ======================
+*.log
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# VS Code
+# ======================
+.vscode/
+.history/
+
+# ======================
+# Testing / Coverage
+# ======================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ======================
+# Vector DBs / Local Data (future RAG)
+# ======================
+data/
+vectorstore/
+chroma/
+faiss_index/
+
+# ======================
+# Ollama (local artifacts if any)
+# ======================
+ollama_cache/
